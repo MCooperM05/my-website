@@ -1,2 +1,2 @@
 # My Portfolio Website
-This project is a website about me, my skills, and the projects I am building.
+This project is a website about me, my skills, and the projects I am building or have built.
