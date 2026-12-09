@@ -1,155 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Cooper Murphy's Portfolio</title>
-        <link href="style.css" rel="stylesheet" type="text/css" media="all">
-    </head>
-    <body>        
-        <!-- Navigation Bar -->
-        <nav class="navbar">
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cooper Murphy's Portfolio</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body id="top">
+    <nav class="navbar" aria-label="Main">
+        <ul>
+            <li><a href="#top">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Games</a></li>
+            <li><a href="#websites">Web</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <header class="hero">
+            <img src="images/rush_short.png" class="bg-image" alt="">
+            <div class="panel">
+                <h1>Cooper Murphy</h1>
+                <img src="images/sq_photo.png" class="prof-photo" alt="Photo of Cooper Murphy">
+                <p>Welcome to my portfolio. Learn more about me below.</p>
+            </div>
+            <section id="about" class="panel">
+                <h2>About Me</h2>
+                <p>Hi, I'm Cooper and I'm a very passionate game developer. I love designing and making new gameplay ideas that I always find engaging with the player. As someone who plays video games, I understand what makes a game fun to play. I love horror, but every genre has something that I can work and create with.</p>
+            </section>
+        </header>
+
+        <section id="certifications" class="section">
+            <h2>Certifications</h2>
+            <p class="intro">My earned certifications.</p>
+            <ul class="tiles">
+                <li class="tile"><img src="images/web_development.png" alt="Web Development Certification"></li>
+                <li class="tile"><img src="images/interculture_skills.png" alt="Intercultural Skills Certification"></li>
+                <li class="tile"><img src="images/ai_professional_skills.png" alt="AI Professional Skills Certification"></li>
+                <li class="tile"><img src="images/ai_javascript_skills.png" alt="AI-Powered JavaScript Certification"></li>
             </ul>
-        </nav>
-
-        <!-- Image Container with overlaid sections -->
-        <div class="image-container">
-            <img src="images/rush_short.png" class="bg-image" alt="Background">
-            
-            <!-- Home Section -->
-            <section id="home"class="home">
-                <section class="home-det">
-                    <h1>Cooper Murphy</h1>
-                    <img src="images/sq_photo.png" class="prof-photo" alt="Profile">
-                    <p>Welcome to my portfolio. Learn more about me below.</p>
-                </section>
-            </section>
-
-            <!-- About Me Section -->
-            <section id="about" class="about">
-                <section class="about-det">
-                    <h2>About Me</h2>
-                    <p>
-                    Hi, I'm Cooper and I'm a very passionate game developer. I love designing and making new
-                    gameplay ideas that I always find engaging with the player. As someone who plays video games, I understand
-                    what makes a game fun to play. I love horror, but every genre has something that I can work and create with.
-                    </p>
-                </section>
-            </section>
-        </div>
-
-        <!-- Certifications Section -->
-        <section id="certifications" class="certifications">
-            <section class="certifications-det">
-                <h3>Certifications</h3>
-                <p>My earned certifications.</p>
-                <div class="certifications-list">
-                    <div class="certification-item"><img src="images/web_development.png" alt="Web Development Certification"></div>
-                    <div class="certification-item"><img src="images/interculture_skills.png" alt="Intercultural Skills Certification"></div>
-                    <div class="certification-item"><img src="images/ai_professional_skills.png" alt="AI Professional Skills Certification"></div>
-                    <div class="certification-item"><img src="images/ai_javascript_skills.png" alt="AI-Powered Javascript Certification"></div>
-                </div>
-            </section>
         </section>
 
-        <!-- Skills Section -->
-        <section id="skills" class="skills">
-            <section class="skills-det">
-                <h3>Skills</h3>
-                <p>My expertise.</p>
-                <div class="skills-list">
-                    <div class="skill-item"><img src="images/unity_logo.png" alt="Unity Logo"></div>
-                    <div class="skill-item"><img src="images/visualstudio_logo.png" alt="Visual Studio Logo"></div>
-                    <div class="skill-item"><img src="images/c++_logo.png" alt="C++ Logo"></div>
-                    <div class="skill-item"><img src="images/csharp_logo.png" alt="CSharp Logo"></div>
-                    <div class="skill-item"><img src="images/adobe_logo.png" alt="Adobe Logo"></div>
-                </div>
-            </section>
+        <section id="skills" class="section alt">
+            <h2>Skills</h2>
+            <p class="intro">My expertise.</p>
+            <ul class="tiles">
+                <li class="tile"><img src="images/unity_logo.png" alt="Unity"></li>
+                <li class="tile"><img src="images/visualstudio_logo.png" alt="Visual Studio"></li>
+                <li class="tile"><img src="images/c++_logo.png" alt="C++"></li>
+                <li class="tile"><img src="images/csharp_logo.png" alt="C#"></li>
+                <li class="tile"><img src="images/adobe_logo.png" alt="Adobe"></li>
+            </ul>
         </section>
 
-        <!-- Game Project Section -->
-        <section id="projects" class="projects">
-            <section class="projects-det">
-                <h4>Game Projects</h4>
-                <p>Games and game-related work that I have done.</p>
-                <div class="projects-list">
-                    <div class="project-item">
-                        <h>RUSH</h>
-                        <p>Escape the person chasing you while avoiding obstacles in an alleyway.</p>
-                        <a href="https://cooper-murphy.itch.io/rush"><h>itch.io</h></a>
-                    </div>
-                    <div class="project-item">
-                        <h>Cooper's Jade Stone</h>
-                        <p>Add a new ore, weapon, and crafting to your Minecraft.</p>
-                        <a href="https://www.curseforge.com/minecraft/mc-mods/coopers-jade-stone">
-                            <h>CurseForge</h>
-                        </a>
-                    </div>
-                </div>
-            </section>
+        <section id="projects" class="section">
+            <h2>Game Projects</h2>
+            <p class="intro">Games and game-related work that I have done.</p>
+            <div class="cards">
+                <article class="card">
+                    <h3>RUSH</h3>
+                    <p>Escape the person chasing you while avoiding obstacles in an alleyway.</p>
+                    <a class="card-link" href="https://cooper-murphy.itch.io/rush">Play on itch.io</a>
+                </article>
+                <article class="card">
+                    <h3>Cooper's Jade Stone</h3>
+                    <p>Add a new ore, weapon, and crafting to your Minecraft.</p>
+                    <a class="card-link" href="https://www.curseforge.com/minecraft/mc-mods/coopers-jade-stone">View on CurseForge</a>
+                </article>
+            </div>
         </section>
 
-        <!-- Web Project Section -->
-        <section id="websites" class="websites">
-            <section class="websites">
-                <h4>Web Projects</h4>
-                <p>Websites that I have developed.</p>
-                <div class="websites-list">
-                    <div class="websites-item">
-                        <h>L'Oreal Product Advisor & Routine Builder</h>
-                        <p>A L'Oreal website that includes a chatbot that assists users in building a skincare, haircare, etc.
-                            routine.
-                        </p>
-                        <a href="https://mcooperm05.github.io/09-prj-loreal-routine-builder/"><h>Link to Website</h></a>
-                    </div>
-                    <div class="websites-item">
-                        <h>NASA Space Explorer</h>
-                        <p>A NASA website that uses NASA's API to allow the user to search for Astronomy Picture of the Day
-                            between specified dates.
-                        </p>
-                        <a href="https://mcooperm05.github.io/07-nasa-space-explorer/"><h>Link to Website</h></a>
-                    </div>
-                    <div class="websites-item">
-                        <h>charity: water Game</h>
-                        <p>A charity: water website that is a game made using enahced JavaScripts that the user can play, 
-                            based on charity: water's mission for helping those in need.
-                        </p>
-                        <a href="https://mcooperm05.github.io/06-cw-game-water-quest-completed/"><h>Link to Website</h></a>
-                    </div>
-                </div>
-            </section>
+        <section id="websites" class="section alt">
+            <h2>Web Projects</h2>
+            <p class="intro">Websites that I have developed.</p>
+            <div class="cards">
+                <article class="card">
+                    <h3>L'Oreal Product Advisor &amp; Routine Builder</h3>
+                    <p>A L'Oreal website that includes a chatbot that assists users in building a skincare, haircare, etc. routine.</p>
+                    <a class="card-link" href="https://mcooperm05.github.io/09-prj-loreal-routine-builder/">Visit website</a>
+                </article>
+                <article class="card">
+                    <h3>NASA Space Explorer</h3>
+                    <p>A NASA website that uses NASA's API to allow the user to search for Astronomy Picture of the Day between specified dates.</p>
+                    <a class="card-link" href="https://mcooperm05.github.io/07-nasa-space-explorer/">Visit website</a>
+                </article>
+                <article class="card">
+                    <h3>charity: water Game</h3>
+                    <p>A charity: water website that is a game made using enhanced JavaScript that the user can play, based on charity: water's mission for helping those in need.</p>
+                    <a class="card-link" href="https://mcooperm05.github.io/06-cw-game-water-quest-completed/">Visit website</a>
+                </article>
+            </div>
         </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="contact">
-            <section class="contact-det">
-                <h5>Contact</h5>
-                <p>Ways to contact me.</p>
-                <div class="contact-list">
-                    <div class="contact-item">
-                        <a href="https://www.linkedin.com/in/m-cooper-murphy/">
-                            <img src="images/linkedin_logo.png" alt="GitHub Logo">
-                        </a>
-                    </div>
-                    <div class="contact-item">
-                        <a href="https://github.com/MCooperM05">
-                            <img src="images/github_logo.png" alt="GitHub Logo">
-                        </a>
-                    </div>
-                </div>
-            </section>
+        <section id="contact" class="section">
+            <h2>Contact</h2>
+            <p class="intro">Ways to contact me.</p>
+            <ul class="tiles">
+                <li class="tile"><a href="https://www.linkedin.com/in/m-cooper-murphy/"><img src="images/linkedin_logo.png" alt="LinkedIn"></a></li>
+                <li class="tile"><a href="https://github.com/MCooperM05"><img src="images/github_logo.png" alt="GitHub"></a></li>
+            </ul>
         </section>
+    </main>
 
-        <!-- Copyright Section -->
-        <section class="copyright">
-            <img src="images/copyright_logo.png" alt="Copyright Logo">
-            <p>2026 Cooper Murphy</p>
-        </section>
-    </body>
+    <footer class="copyright">
+        <img src="images/copyright_logo.png" alt="Copyright">
+        <p>2026 Cooper Murphy</p>
+    </footer>
+
+    <a href="#top" class="back-to-top" aria-label="Back to top">&#8593;</a>
+</body>
 </html>
